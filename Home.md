@@ -1,6 +1,6 @@
-Welcome to the PetrEng wiki!
+Welcome to the petrolpy wiki!
 
-Current project ideas:
+Current projects:
 
-* Decline Curve Analysis GUI using tkinter or kivy (code-name Zeus)
-* Calculate drilling trajectory and plot it from survey (code-name Vulcan)
+* (Zeus) Decline Curve Analysis GUI using tkinter or kivy (starting as a jupyter notebook)
+* (Vulcan) Calculate drilling trajectory and plot it from survey
