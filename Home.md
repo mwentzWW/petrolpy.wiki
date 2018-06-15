@@ -1,4 +1,4 @@
-Welcome to the petrolpy wiki!
+# Welcome to the petrolpy wiki!
 
 Current projects:
 
